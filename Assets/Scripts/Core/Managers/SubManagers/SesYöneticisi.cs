@@ -17,7 +17,7 @@ namespace Sirk.Yönetici.Ses
 
         #endregion
         #region Ayarlar
-        [SerializeField, Min(1), BoxGroup("Ayarlar")] private int _sfxHavuzuBoyutu = 8;
+        [SerializeField, UnityEngine.Min(1), BoxGroup("Ayarlar")] private int _sfxHavuzuBoyutu = 8;
 
         #endregion
         #region Veri
