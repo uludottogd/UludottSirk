@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8497554f0aa3c324687f6b0da9d1051b, type: 3}
+  m_Name: "Eri\u015FilebilirlikVarsay\u0131lanlar\u0131"
+  m_EditorClassIdentifier: "Assembly-CSharp::Sirk.Ayarlar.Eri\u015FilebilirlikVarsay\u0131lanlar\u0131"
+  "y\xFCksekKontrastAktif": 0
+  "renkK\xF6rl\xFC\u011F\xFCModu": 0
+  "bas\u0131l\u0131TutYerineA\xE7Kapa": 1
+  qteZorluk: 1
+  "kameraSars\u0131nt\u0131s\u0131Kapal\u0131": 0

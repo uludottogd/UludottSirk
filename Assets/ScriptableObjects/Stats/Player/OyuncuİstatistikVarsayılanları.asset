@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c966ccd46b336464aa6d79fe1912d0f2, type: 3}
+  m_Name: "Oyuncu\u0130statistikVarsay\u0131lanlar\u0131"
+  m_EditorClassIdentifier: "Assembly-CSharp::Sirk.\u0130statistikler.Oyuncu.Oyuncu\u0130statistikVarsay\u0131lanlar\u0131"
+  Can:
+    "varsay\u0131lan": 100
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 100
+  "A\u011F\u0131rl\u0131k":
+    "varsay\u0131lan": 5
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 10
+  "HareketH\u0131z\u0131":
+    "varsay\u0131lan": 3
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 10
+  "Ko\u015FmaH\u0131z\xC7arpan\u0131":
+    "varsay\u0131lan": 1.5
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 1
+    maksimum: 5
+  "SaklanmaH\u0131z\xC7arpan\u0131":
+    "varsay\u0131lan": 0.5
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 1
+  "Z\u0131plamaG\xFCc\xFC":
+    "varsay\u0131lan": 20
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 50
+  NormalUzunluk:
+    "varsay\u0131lan": 2
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0.5
+    maksimum: 3
+  "E\u011FilmeUzunluk\xC7arpan\u0131":
+    "varsay\u0131lan": 0.5
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0.25
+    maksimum: 0.75
+  "Geni\u015Flik":
+    "varsay\u0131lan": 0.5
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0.125
+    maksimum: 0.75
+  "Etkile\u015FimMesafesi":
+    "varsay\u0131lan": 2.5
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 10
+  "FareHassasiyeti\xC7arpan\u0131":
+    "varsay\u0131lan": 1
+    "s\u0131n\u0131rlar\u0131Belirle": 0
+    minimum: 0
+    maksimum: 2

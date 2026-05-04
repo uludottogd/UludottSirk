@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e758abf4fa3bdb245a17f6b33a8acacd, type: 3}
+  m_Name: "GrafikVarsay\u0131lanlar\u0131"
+  m_EditorClassIdentifier: "Assembly-CSharp::Sirk.Ayarlar.GrafikVarsay\u0131lanlar\u0131"
+  "\xE7\xF6z\xFCn\xFCrl\xFCkEn": 1920
+  "\xE7\xF6z\xFCn\xFCrl\xFCkBoy": 1080
+  ekranModu: 1
+  "yenilemeH\u0131z\u0131": 60
+  "yenilemeH\u0131z\u0131Paydas\u0131": 1
+  vSyncAktif: 1
+  fpsLimiti: 60
+  fov: 80
+  gamma: 1
+  brightness: 1
+  contrast: 1
+  hdrAktif: 0
+  grafikPreset: 2
+  textureKalitesi: 0
+  shadowKalitesi: 2
+  shadowMesafesi: 150
+  antiAliasing: 2
+  ambientOcclusionAktif: 1
+  reflectionsAktif: 1
+  volumetrikAktif: 1
+  motionBlurAktif: 0
+  depthOfFieldAktif: 1
+  bloomAktif: 1

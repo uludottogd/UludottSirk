@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbb70775ab180d459c517be69402b6d, type: 3}
+  m_Name: "KontrolVarsay\u0131lanlar\u0131"
+  m_EditorClassIdentifier: "Assembly-CSharp::Sirk.Ayarlar.KontrolVarsay\u0131lanlar\u0131"
+  "inputCihaz\u0131": 0
+  fareHassasiyeti: 50
+  xEkseniTers: 0
+  yEkseniTers: 0
+  "fareYumu\u015FatmaAktif": 0
+  "fare\u0130vmelenmesiAktif": 0
+  stickHassasiyeti: 1
+  deadzone: 0.1
+  "titre\u015FimAktif": 1
+  "titre\u015Fim\u015Eiddeti": 1
